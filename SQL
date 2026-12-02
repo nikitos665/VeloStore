@@ -1,0 +1,94 @@
+
+Project velodrive {
+  database_type: 'SQLite'
+}
+
+// Роли пользователей
+Table roles {
+  id integer [primary key]
+  name varchar [unique, not null]
+}
+
+// Пользователи
+Table users {
+  id integer [primary key, increment]
+  role_id integer [not null, ref: > roles.id]
+  full_name varchar [not null]
+  login varchar [unique, not null]
+  password varchar [not null]
+}
+
+// Категории товаров
+Table categories {
+  id integer [primary key, increment]
+  name varchar [unique, not null]
+}
+
+// Производители
+Table manufacturers {
+  id integer [primary key, increment]
+  name varchar [unique, not null]
+}
+
+// Поставщики
+Table suppliers {
+  id integer [primary key, increment]
+  name varchar [unique, not null]
+}
+
+// Единицы измерения
+Table units {
+  id integer [primary key, increment]
+  name varchar [unique, not null]
+}
+
+// Товары
+Table products {
+  id integer [primary key, increment]
+  article varchar [unique, not null]
+  name varchar [not null]
+  unit_id integer [ref: > units.id]
+  price real [not null, note: 'CHECK(price >= 0)']
+  supplier_id integer [ref: > suppliers.id]
+  manufacturer_id integer [ref: > manufacturers.id]
+  category_id integer [ref: > categories.id]
+  discount real [not null, default: 0, note: 'CHECK(discount >= 0 AND discount <= 100)']
+  stock integer [not null, default: 0, note: 'CHECK(stock >= 0)']
+  description text
+  image_path text
+}
+
+// Пункты выдачи
+Table pickup_points {
+  id integer [primary key, increment]
+  address varchar [unique, not null]
+}
+
+// Клиенты
+Table clients {
+  id integer [primary key, increment]
+  full_name varchar [unique, not null]
+}
+
+// Заказы
+Table orders {
+  id integer [primary key]
+  client_id integer [ref: > clients.id]
+  order_date text
+  delivery_date text
+  pickup_point_id integer [ref: > pickup_points.id]
+  pickup_code text
+  status text
+}
+
+// Состав заказов
+Table order_items {
+  id integer [primary key, increment]
+  order_id integer [not null]
+  product_id integer [not null, ref: > products.id]
+  quantity integer [not null, note: 'CHECK(quantity > 0)']
+}
+
+// Связь заказа с его составом
+Ref: order_items.order_id > orders.id [delete: cascade]
+
