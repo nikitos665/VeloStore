@@ -28,4 +28,38 @@
 - `src/main/resources/seed.sql` — создание нормализованной БД и импорт исходных данных.
 - `src/main/resources/images/` — предоставленные изображения и иконки.
 
+## Главное окно администратора
+
+<img width="1280" height="749" alt="image" src="https://github.com/user-attachments/assets/b12adf5e-1468-4c9a-8069-6746c78e1984" />
+
+## Окно добавление
+
+<img width="455" height="396" alt="image" src="https://github.com/user-attachments/assets/031a18fa-8754-4a2d-a4c9-a1f795a55941" />
+
+## Окно редактирования
+
+<img width="455" height="412" alt="image" src="https://github.com/user-attachments/assets/74530599-0833-4a91-a755-bd7978034fe9" />
+
+## Окно сортировки
+
+<img width="158" height="119" alt="image" src="https://github.com/user-attachments/assets/ddb66d28-8b34-4e3c-879d-685dba37131e" />
+
+## Окно заказов
+
+<img width="661" height="385" alt="image" src="https://github.com/user-attachments/assets/df8da122-8397-4e57-b173-45258b209061" />
+
+## Окно добавления заказов
+
+<img width="379" height="281" alt="image" src="https://github.com/user-attachments/assets/ccf35c99-ed39-4079-b7e5-d855a2d3eaee" />
+
+## Окно редактирования заказов
+
+<img width="377" height="277" alt="image" src="https://github.com/user-attachments/assets/3542d5d9-9134-415b-bb99-c858336c2bc7" />
+
+
+
+
+
+
+
 
