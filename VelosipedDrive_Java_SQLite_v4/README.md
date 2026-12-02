@@ -1,4 +1,4 @@
-# ВелосипедДрайв — Java + SQLite
+# ВелосипедДрайв
 
 ## Запуск
 Требуется JDK 17+ и Maven.
@@ -27,6 +27,10 @@
 - `src/main/java/ru/velodrive/Main.java` — интерфейс и логика приложения.
 - `src/main/resources/seed.sql` — создание нормализованной БД и импорт исходных данных.
 - `src/main/resources/images/` — предоставленные изображения и иконки.
+
+## Окно авторизации 
+
+<img width="636" height="484" alt="image" src="https://github.com/user-attachments/assets/04afe952-fd6e-40a2-ab47-bf4d7266ceed" />
 
 ## Главное окно администратора
 
